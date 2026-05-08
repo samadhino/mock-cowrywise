@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cowrywise helps Nigerians save and invest money regularly. One app for all your savings and investment needs." />
+  <meta name="theme-color" content="#0067f5" />
+  <title>Cowrywise</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <!-- External CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="cookie-banner" id="cookieBanner">
+    <div class="container d-flex align-items-center justify-content-between gap-3 flex-wrap">
+      <p class="mb-0 small">
+        We use cookies on our website to help us provide the best browsing experience. By continuing to use our website you are deemed to have agreed to the use of cookies.
+        <a href="#" class="ms-1">Learn More</a>
+      </p>
+      <button class="btn-ok" onclick="document.getElementById('cookieBanner').style.display='none'">OK</button>
+    </div>
+  </div>
+
+  <nav class="navbar-main" id="mainNav">
+    <div class="container">
+      <div class="d-flex align-items-center justify-content-between w-100">
+
+        <!-- Brand -->
+        <a href="#" class="navbar-brand"><span style="color:#0067f5;">Cowry</span>wise</a>
+
+        <!-- Desktop Nav -->
+        <div class="d-none d-lg-flex align-items-center gap-1">
+
+          <!-- Personal Dropdown -->
+          <div class="nav-item dropdown">
+            <a class="nav-link-main dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">Personal</a>
+            <ul class="dropdown-menu">
+              <li>
+                <a class="dropdown-item-main" href="#">
+                  <span class="item-title">💰 Savings</span>
+                  <span class="item-desc">Save and earn amazing returns</span>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-item-main" href="#">
+                  <span class="item-title">📈 Mutual Funds</span>
+                  <span class="item-desc">Grow your wealth without chasing charts</span>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-item-main" href="#">
+                  <span class="item-title">📊 Stocks <span class="badge-new">NEW</span></span>
+                  <span class="item-desc">Own a slice of Nigeria's top companies</span>
+                </a>
+              </li>
+              <li><div class="dropdown-section-label">Growth tools</div></li>
+              <li><a class="dropdown-item-main" href="#"><span class="item-title">Estimate your interests ↗</span></a></li>
+              <li><a class="dropdown-item-main" href="#"><span class="item-title">Know your risk appetite ↗</span></a></li>
+              <li><a class="dropdown-item-main" href="#"><span class="item-title">Plan your child's education ↗</span></a></li>
+            </ul>
+          </div>
+
+          
+          <div class="nav-item dropdown">
+            <a class="nav-link-main dropdown-toggle" href="#" data-bs-toggle="dropdown">Business</a>
+            <ul class="dropdown-menu">
+              <li>
+                <a class="dropdown-item-main" href="#">
+                  <span class="item-title">🌱 Sprout</span>
+                  <span class="item-desc">Put your business idle cash to work</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          
+          <div class="nav-item dropdown">
+            <a class="nav-link-main dropdown-toggle" href="#" data-bs-toggle="dropdown">Developer</a>
+            <ul class="dropdown-menu">
+              <li>
+                <a class="dropdown-item-main" href="#">
+                  <span class="item-title">⚡ Embed</span>
+                  <span class="item-desc">Offer investment services in your app</span>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-item-main" href="#">
+                  <span class="item-title">📄 Docs</span>
+                  <span class="item-desc">Read how to integrate the Embed API</span>
+                </a>
+              </li>
+              <li><div class="dropdown-section-label">Connect</div></li>
+              <li><a class="dropdown-item-main" href="#"><span class="item-title">Join Embed on Slack ↗</span></a></li>
+            </ul>
+          </div>
+
+          
+          <div class="nav-item dropdown">
+            <a class="nav-link-main dropdown-toggle" href="#" data-bs-toggle="dropdown">Learn</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item-main" href="#"><span class="item-title">📖 Glossary</span><span class="item-desc">Learn from a curation of simple money terms</span></a></li>
+              <li><a class="dropdown-item-main" href="#"><span class="item-title">✍️ Blog</span><span class="item-desc">Announcements, articles and stories</span></a></li>
+              <li><a class="dropdown-item-main" href="#"><span class="item-title">❓ Help Center</span><span class="item-desc">Everything you need to use Cowrywise</span></a></li>
+            </ul>
+          </div>
+
+          <a class="nav-link-main" href="#">About</a>
+          <a class="nav-link-main" href="#">FAQ's</a>
+          <a class="nav-link-main" href="#">Security</a>
+        </div>
+
+        
+        <div class="d-none d-lg-flex align-items-center gap-2">
+          <a href="./copy/signin.html" class="nav-link-main btn-nav-login">Log In</a>
+          <a href="./copy/signup.html" class="nav-link-main btn-nav-signup">Sign Up</a>
+        </div>
+
+        
+        <button class="d-lg-none btn btn-sm btn-outline-secondary border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mobileMenu">
+          <i class="bi bi-list fs-4"></i>
+        </button>
+      </div>
+
+      
+      <div class="collapse d-lg-none" id="mobileMenu">
+        <div class="py-3 border-top mt-2">
+          <a class="nav-link-main d-block py-2" href="#">Personal</a>
+          <a class="nav-link-main d-block py-2" href="#">Business</a>
+          <a class="nav-link-main d-block py-2" href="#">Developer</a>
+          <a class="nav-link-main d-block py-2" href="#">Learn</a>
+          <a class="nav-link-main d-block py-2" href="#">About</a>
+          <a class="nav-link-main d-block py-2" href="#">FAQ's</a>
+          <a class="nav-link-main d-block py-2" href="#">Security</a>
+          <div class="d-flex gap-2 mt-3">
+            <a href="#" class="btn-nav-login nav-link-main">Log In</a>
+            <a href="#" class="btn-nav-signup nav-link-main">Sign Up</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero-section">
+    <div class="container">
+      <div class="row align-items-center">
+
+    
+        <div class="col-lg-6 reveal">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            Trusted by 2M+ Nigerians
+          </div>
+          <h1 class="hero-title">
+            Watch your money<br />
+            <span class="text-blue">do more</span>
+          </h1>
+          <p class="hero-subtitle">
+            One app. All your savings and investment needs. Trusted by individuals, HNIs, and corporates.
+          </p>
+          <a href="#" class="btn-hero-primary">
+            Start building wealth <i class="bi bi-arrow-right"></i>
+          </a>
+          <div class="hero-trust">
+            <div class="trust-avatars">
+              <div class="trust-avatar">AB</div>
+              <div class="trust-avatar">CK</div>
+              <div class="trust-avatar">DO</div>
+              <div class="trust-avatar">EF</div>
+            </div>
+            <span>Over <strong>2 million</strong> people are already growing</span>
+          </div>
+        </div>
+
+    
+        <div class="col-lg-6 reveal">
+          <div class="hero-visual">
+
+    
+            <div class="float-card float-card-1">
+              <div class="fc-label">Monthly return</div>
+              <div class="fc-value">+₦12,450</div>
+              <div class="fc-sub">↑ 18.6% p.a.</div>
+            </div>
+
+     
+            <div class="hero-card-main">
+              <div class="hero-card-header">
+                <span class="hero-card-title">My Portfolio</span>
+                <span class="hero-card-badge">ACTIVE</span>
+              </div>
+              <div class="hero-balance-label">Total Balance</div>
+              <div class="hero-balance-amount">₦2,841,500</div>
+              <div class="hero-balance-growth">
+                <i class="bi bi-arrow-up-right"></i> +₦184,220 this month
+              </div>
+              <div class="hero-chart">
+                <div style="height:100%; display:flex; align-items:flex-end; padding:8px; gap:6px; position:relative; z-index:1;">
+                  <div style="flex:1; background:rgba(255,255,255,0.4); border-radius:4px 4px 0 0; height:40%;"></div>
+                  <div style="flex:1; background:rgba(255,255,255,0.4); border-radius:4px 4px 0 0; height:55%;"></div>
+                  <div style="flex:1; background:rgba(255,255,255,0.4); border-radius:4px 4px 0 0; height:45%;"></div>
+                  <div style="flex:1; background:rgba(255,255,255,0.4); border-radius:4px 4px 0 0; height:70%;"></div>
+                  <div style="flex:1; background:rgba(255,255,255,0.4); border-radius:4px 4px 0 0; height:60%;"></div>
+                  <div style="flex:1; background:rgba(255,255,255,0.5); border-radius:4px 4px 0 0; height:80%;"></div>
+                  <div style="flex:1; background:rgba(255,255,255,0.5); border-radius:4px 4px 0 0; height:75%;"></div>
+                  <div style="flex:1; background:white; border-radius:4px 4px 0 0; height:95%;"></div>
+                </div>
+              </div>
+              <div class="hero-card-actions">
+                <button class="hero-card-action-btn">💰 Savings</button>
+                <button class="hero-card-action-btn">📈 Funds</button>
+                <button class="hero-card-action-btn primary">
+                  <i class="bi bi-plus-lg"></i> Add Money
+                </button>
+              </div>
+            </div>
+
+                 <div class="float-card float-card-2">
+              <div class="fc-label">Savings goal</div>
+              <div class="fc-value">MacBook Pro</div>
+              <div class="fc-sub">78% achieved 🎯</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="products-section">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-7 reveal">
+          <div class="section-label">Our Products</div>
+          <h2 class="section-title">How would you like<br />to grow?</h2>
+          <p class="section-subtitle">
+            All your wealth-building tools, finally in one app. Save automatically for the things you care about and grow your wealth the smart way.
+          </p>
+          <div class="mt-4">
+            <a href="#" class="btn-hero-primary">Start now <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4 mt-5">
+
+  
+        <div class="col-md-4 reveal">
+          <div class="product-card featured">
+            <div class="pc-icon">💰</div>
+            <div class="pc-title">Savings</div>
+            <p class="pc-desc">Automate savings for your important goals, from simple milestones to big dreams and earn steady returns.</p>
+            <a href="#" class="pc-link">Learn more <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+
+  
+        <div class="col-md-4 reveal">
+          <div class="product-card">
+            <div class="pc-icon blue">📈</div>
+            <div class="pc-title">Mutual Funds</div>
+            <p class="pc-desc">Smart returns without guesswork. Our mutual funds handle it, letting you focus on your goals.</p>
+            <a href="#" class="pc-link">Learn more <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+
+    
+        <div class="col-md-4 reveal">
+          <div class="product-card">
+            <div class="pc-icon green">📊</div>
+            <div class="pc-title">Stocks <span class="badge-new">NEW</span></div>
+            <p class="pc-desc">Co-own Nigeria's top companies, from market leaders to newcomers and grow with them.</p>
+            <a href="#" class="pc-link">Learn more <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="trust-section">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+
+        <div class="col-lg-5 reveal">
+          <div class="section-label" style="color:#7ab8ff;">Built on trust</div>
+          <h2 class="section-title">Built on trust.<br /><span style="font-style:italic;">Backed by results.</span></h2>
+          <p class="section-subtitle" style="margin-top:16px;">
+            We handle money the way it should be, <strong style="color:white;">responsibly</strong>. We're regulated by the SEC and built for transparency. No hidden tricks, no risky plays — just access to assets designed to grow your wealth the right way.
+          </p>
+          <a href="#" class="btn-hero-primary mt-4" style="background:var(--blue-primary);">
+            Start investing <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="col-lg-6 offset-lg-1 reveal">
+          <div class="trust-card">
+            <div class="sec-badge">
+              <span class="sec-dot"></span>
+              SEC Licensed Fund Manager
+            </div>
+            <div class="tc-title">Grow with clarity, not confusion.</div>
+            <div class="tc-body">
+              What's better than watching your money grow in real time? Tracking your investments, savings, and returns without the guesswork.
+            </div>
+            <div class="trust-feature-list">
+              <div class="trust-feature-item">
+                <div class="trust-feature-icon"><i class="bi bi-check-lg"></i></div>
+                <span>SEC licensed with full regulatory compliance</span>
+              </div>
+              <div class="trust-feature-item">
+                <div class="trust-feature-icon"><i class="bi bi-check-lg"></i></div>
+                <span>Your funds are held by regulated custodians</span>
+              </div>
+              <div class="trust-feature-item">
+                <div class="trust-feature-icon"><i class="bi bi-check-lg"></i></div>
+                <span>Bank-grade encryption and 2FA protection</span>
+              </div>
+              <div class="trust-feature-item">
+                <div class="trust-feature-icon"><i class="bi bi-check-lg"></i></div>
+                <span>Full transparency — no hidden fees or tricks</span>
+              </div>
+            </div>
+          </div>
+
+        
+          <div class="row mt-4">
+            <div class="col-4">
+              <div class="trust-stat">
+                <div class="stat-number">2M+</div>
+                <div class="stat-label">Customers</div>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="trust-stat">
+                <div class="stat-number">₦50B+</div>
+                <div class="stat-label">Assets Managed</div>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="trust-stat">
+                <div class="stat-number">7+</div>
+                <div class="stat-label">Years Running</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="goals-section">
+    <div class="container mb-4 reveal">
+      <h2 class="section-title text-center">You name it,<br />we've figured it out.</h2>
+    </div>
+    <div class="goals-ticker-wrap">
+      <div class="goals-ticker">
+        <!-- First set -->
+        <div class="goal-pill">Automate and build my savings <span class="pill-arrow">→</span></div>
+        <div class="goal-pill">Access Naira &amp; USD investments <span class="pill-arrow">→</span></div>
+        <div class="goal-pill">Get better returns on my money <span class="pill-arrow">→</span></div>
+        <div class="goal-pill">Invest my business cash <span class="pill-arrow">→</span></div>
+        <div class="goal-pill">Invest in mutual funds easily <span class="pill-arrow">→</span></div>
+        <div class="goal-pill">Invest in stocks <span class="pill-arrow">→</span></div>
+        <div class="goal-pill">Save for my child's education <span class="pill-arrow">→</span></div>
+        <div class="goal-pill">Earn in dollars <span class="pill-arrow">→</span></div>
+        <div class="goal-pill">Build an emergency fund <span class="pill-arrow">→</span></div>
+        <div class="goal-pill">Grow my retirement savings <span class="pill-arrow">→</span></div>
+        <!-- Duplicate for infinite scroll -->
+        <div class="goal-pill">Automate and build my savings <span class="pill-arrow">→</span></div>
+        <div class="goal-pill">Access Naira &amp; USD investments <span class="pill-arrow">→</span></div>
+        <div class="goal-pill">Get better returns on my money <span class="pill-arrow">→</span></div>
+        <div class="goal-pill">Invest my business cash <span class="pill-arrow">→</span></div>
+        <div class="goal-pill">Invest in mutual funds easily <span class="pill-arrow">→</span></div>
+        <div class="goal-pill">Invest in stocks <span class="pill-arrow">→</span></div>
+        <div class="goal-pill">Save for my child's education <span class="pill-arrow">→</span></div>
+        <div class="goal-pill">Earn in dollars <span class="pill-arrow">→</span></div>
+        <div class="goal-pill">Build an emergency fund <span class="pill-arrow">→</span></div>
+        <div class="goal-pill">Grow my retirement savings <span class="pill-arrow">→</span></div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="calculator-section">
+    <div class="container">
+      <div class="calc-card">
+        <div class="row align-items-center gy-5">
+
+          <!-- Left: Controls -->
+          <div class="col-lg-5 reveal" style="position:relative; z-index:1;">
+            <div class="section-label" style="color:#7ab8ff;">Investment Calculator</div>
+            <h2 class="section-title" style="color:white;">Time really is money</h2>
+            <p class="section-subtitle" style="color:rgba(255,255,255,0.6); margin-bottom:28px;">
+              Sometimes the best time to invest was yesterday. The next best? Today. See how your money could've grown.
+            </p>
+
+            <div class="mb-3">
+              <div class="calc-result-label">Investment amount (₦)</div>
+              <input type="number" class="calc-amount-input" id="calcAmount" value="100000" placeholder="e.g. 100,000" />
+            </div>
+
+            <div class="mb-3">
+              <div class="calc-result-label">Frequency</div>
+              <div class="calc-toggle-group">
+                <button class="calc-toggle-btn active" onclick="setFreq(this,'once')">Just once</button>
+                <button class="calc-toggle-btn" onclick="setFreq(this,'weekly')">Every week</button>
+                <button class="calc-toggle-btn" onclick="setFreq(this,'monthly')">Every month</button>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <div class="calc-result-label">Starting from</div>
+              <div class="calc-toggle-group">
+                <button class="calc-toggle-btn active" onclick="setDuration(this,1)">Last year</button>
+                <button class="calc-toggle-btn" onclick="setDuration(this,3)">3 years ago</button>
+                <button class="calc-toggle-btn" onclick="setDuration(this,5)">5 years ago</button>
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <div class="calc-result-label">Currency</div>
+              <div class="calc-toggle-group">
+                <button class="calc-toggle-btn active" onclick="setCurrency(this,'ngn')">Naira ₦</button>
+                <button class="calc-toggle-btn" onclick="setCurrency(this,'usd')">Dollar $</button>
+              </div>
+            </div>
+
+            <a href="#" class="btn-hero-primary">
+              Start investing now <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+
+          <!-- Right: Results -->
+          <div class="col-lg-6 offset-lg-1 reveal" style="position:relative; z-index:1;">
+            <div class="calc-result-label">Today, you'd have</div>
+            <div class="calc-result-value" id="calcTotal">₦186,000</div>
+
+            <div class="calc-bar-wrap">
+              <div class="calc-bar" id="calcBar"></div>
+            </div>
+
+            <div class="calc-compare">
+              <div class="calc-compare-item highlight">
+                <div class="cci-label">Earned on Cowrywise</div>
+                <div class="cci-value" id="calcCowrywise">₦86,000</div>
+              </div>
+              <div class="calc-compare-item">
+                <div class="cci-label">Earned with your bank</div>
+                <div class="cci-value" id="calcBank">₦14,000</div>
+              </div>
+            </div>
+
+            <div class="calc-note">
+              Estimations are based on the average performance of conservative mutual funds on Cowrywise from 2019. Calculation excludes processing fees.
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <div class="section-label">Customer Stories</div>
+        <h2 class="section-title">Millions of customers<br />can't be wrong</h2>
+        <p class="section-subtitle mx-auto" style="margin-top:14px;">
+          Your goals are personal. That's why over two million Nigerians trust Cowrywise to help them grow, their way.
+        </p>
+      </div>
+
+      <div class="row g-4">
+
+        <div class="col-md-6 col-lg-3 reveal">
+          <div class="testimonial-card">
+            <div style="width:52px; height:52px; border-radius:50%; background:linear-gradient(135deg,#0067f5,#00c48c); margin-bottom:14px; display:flex; align-items:center; justify-content:center; color:white; font-weight:700; font-size:1.1rem; border:3px solid #e8f0fe;">M</div>
+            <div class="testimonial-quote">It impacted my finances positively.</div>
+            <div class="testimonial-meta">
+              <div class="tm-name">Moyosoluwa</div>
+              <div class="tm-since">Customer since '21</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3 reveal">
+          <div class="testimonial-card">
+            <div style="width:52px; height:52px; border-radius:50%; background:linear-gradient(135deg,#f97316,#ef4444); margin-bottom:14px; display:flex; align-items:center; justify-content:center; color:white; font-weight:700; font-size:1.1rem; border:3px solid #fff0e8;">C</div>
+            <div class="testimonial-quote">Makes my money work for me</div>
+            <div class="testimonial-meta">
+              <div class="tm-name">Conscience</div>
+              <div class="tm-since">Customer since '20</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3 reveal">
+          <div class="testimonial-card">
+            <div style="width:52px; height:52px; border-radius:50%; background:linear-gradient(135deg,#8b5cf6,#ec4899); margin-bottom:14px; display:flex; align-items:center; justify-content:center; color:white; font-weight:700; font-size:1.1rem; border:3px solid #f3eeff;">F</div>
+            <div class="testimonial-quote">Helped improve my saving habits.</div>
+            <div class="testimonial-meta">
+              <div class="tm-name">Funmilola</div>
+              <div class="tm-since">Customer since '20</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3 reveal">
+          <div class="testimonial-card">
+            <div style="width:52px; height:52px; border-radius:50%; background:linear-gradient(135deg,#0ea5e9,#06b6d4); margin-bottom:14px; display:flex; align-items:center; justify-content:center; color:white; font-weight:700; font-size:1.1rem; border:3px solid #e0f7ff;">O</div>
+            <div class="testimonial-quote">Helped me stay consistent</div>
+            <div class="testimonial-meta">
+              <div class="tm-name">Oyindamola</div>
+              <div class="tm-since">Customer since '23</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="cta-section">
+    <div class="container" style="position:relative; z-index:1;">
+      <p class="mb-2" style="color:rgba(255,255,255,0.7); font-size:0.85rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase;">Your future won't wait.</p>
+      <h2 class="section-title reveal">Start growing today</h2>
+      <p class="section-subtitle reveal">Trusted by millions of Nigerians like you.</p>
+      <div class="reveal">
+        <a href="#" class="btn-cta-white mb-4">
+          <i class="bi bi-rocket-takeoff"></i> Create free account
+        </a>
+        <div class="store-badges">
+          <a href="#" class="store-badge">
+            <i class="bi bi-google-play"></i>
+            <span><small style="opacity:.7;">Get it on</small><br /><strong>Play Store</strong></span>
+          </a>
+          <a href="#" class="store-badge">
+            <i class="bi bi-apple"></i>
+            <span><small style="opacity:.7;">Download on</small><br /><strong>App Store</strong></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <footer class="footer">
+    <div class="container">
+      <div class="row gy-5">
+
+        <!-- Brand Column -->
+        <div class="col-lg-3">
+          <span class="footer-logo"><span>Cowry</span>wise</span>
+          <p class="footer-tagline">
+            Cowrywise Financial Technology Limited is a fund manager duly licensed by the SEC of Nigeria.
+          </p>
+          <div class="footer-social">
+            <a href="#" class="social-btn" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-btn" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+            <a href="#" class="social-btn" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="social-btn" aria-label="Telegram"><i class="bi bi-telegram"></i></a>
+          </div>
+          <div class="footer-address">
+            <i class="bi bi-geo-alt"></i>
+            5C Reverend Ogunbiyi Street, Ikeja GRA, Lagos, Nigeria 🇳🇬
+          </div>
+        </div>
+
+       
+        <div class="col-6 col-lg-2">
+          <div class="footer-col-title">Company</div>
+          <ul>
+            <li><a href="#" class="footer-link">About Us</a></li>
+            <li><a href="#" class="footer-link">Press</a></li>
+            <li><a href="#" class="footer-link">Careers</a></li>
+            <li><a href="#" class="footer-link">Ambassadors</a></li>
+            <li><a href="#" class="footer-link">Privacy</a></li>
+            <li><a href="#" class="footer-link">Terms</a></li>
+          </ul>
+        </div>
+
+        <!-- Product -->
+        <div class="col-6 col-lg-2">
+          <div class="footer-col-title">Product</div>
+          <ul>
+            <li><a href="#" class="footer-link">Savings</a></li>
+            <li><a href="#" class="footer-link">Mutual Funds</a></li>
+            <li><a href="#" class="footer-link">Stocks</a></li>
+            <li><a href="#" class="footer-link">Kids</a></li>
+            <li><a href="#" class="footer-link">Embed API</a></li>
+            <li><a href="#" class="footer-link">Sprout</a></li>
+            <li><a href="#" class="footer-link">Halal</a></li>
+          </ul>
+        </div>
+
+        <!-- Resources -->
+        <div class="col-6 col-lg-2">
+          <div class="footer-col-title">Resources</div>
+          <ul>
+            <li><a href="#" class="footer-link">Media</a></li>
+            <li><a href="#" class="footer-link">Security</a></li>
+            <li><a href="#" class="footer-link">FAQs</a></li>
+            <li><a href="#" class="footer-link">IMS Policy</a></li>
+            <li><a href="#" class="footer-link">Complaints</a></li>
+            <li><a href="#" class="footer-link">Simplified</a></li>
+            <li><a href="#" class="footer-link">Engineering</a></li>
+            <li><a href="#" class="footer-link">Glossary</a></li>
+            <li><a href="#" class="footer-link">Estimate interest</a></li>
+            <li><a href="#" class="footer-link">Blog</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="col-6 col-lg-2">
+          <div class="footer-col-title">Contact</div>
+          <ul>
+            <li><a href="mailto:support@cowrywise.com" class="footer-link">support@cowrywise.com</a></li>
+            <li><a href="tel:07000COWRYWISE" class="footer-link">07000COWRYWISE</a></li>
+            <li><a href="#" class="footer-link">WhatsApp</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <hr class="footer-divider" />
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <div>
+          <p class="footer-disclaimer">
+            Cowrywise Financial Technology Limited ("Cowrywise") is a Fund/Portfolio Manager duly licensed by the Securities and Exchange Commission (SEC) of Nigeria, with License #1940 and its sister company, CFTL Digital Services Limited, is a Digital Sub-Broker duly licensed by the SEC, with License #3005.
+            Our mutual funds are managed by our fund management partners and made available to our clients through our web and mobile applications. Any historical returns or expected returns are hypothetical in nature and may not reflect actual future performance.
+            Google Play and the Google Play logo are trademarks of Google LLC. Apple, the Apple logo, and iPhone are trademarks of Apple Inc.
+          </p>
+          <p class="footer-copyright">© 2026 Cowrywise Financial Technology. All rights reserved. RC 1419869.</p>
+        </div>
+        <div class="sec-license-badge">
+          <div class="slb-title">🛡 SEC Licensed</div>
+          <div class="slb-sub">Fund Manager</div>
+          <div class="slb-sub" style="margin-top:2px; font-size:0.58rem; color:rgba(255,255,255,0.25);">License #1940</div>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    // ==========================================
+    // NAVBAR SCROLL EFFECT
+    // ==========================================
+    window.addEventListener('scroll', () => {
+      const nav = document.getElementById('mainNav');
+      if (window.scrollY > 60) {
+        nav.classList.add('scrolled');
+      } else {
+        nav.classList.remove('scrolled');
+      }
+    });
+
+    // ==========================================
+    // SCROLL REVEAL
+    // ==========================================
+    const revealEls = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => {
+            entry.target.classList.add('visible');
+          }, 80 * (entry.target.dataset.delay || 0));
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach((el, i) => {
+      el.dataset.delay = i % 4;
+      revealObserver.observe(el);
+    });
+
+  
+    let freq = 'once';
+    let durationYears = 1;
+    let currency = 'ngn';
+
+    const cowrywiseRate = 0.186; // 18.6% annual
+    const bankRate      = 0.065; // 6.5% annual
+
+    function setFreq(btn, val) {
+      document.querySelectorAll('[onclick^="setFreq"]').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      freq = val;
+      calculate();
+    }
+    function setDuration(btn, val) {
+      document.querySelectorAll('[onclick^="setDuration"]').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      durationYears = val;
+      calculate();
+    }
+    function setCurrency(btn, val) {
+      document.querySelectorAll('[onclick^="setCurrency"]').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      currency = val;
+      calculate();
+    }
+
+    function fmt(n) {
+      const sym = currency === 'ngn' ? '₦' : '$';
+      return sym + Math.round(n).toLocaleString();
+    }
+
+    function calculate() {
+      const principal = parseFloat(document.getElementById('calcAmount').value) || 0;
+      let n = durationYears;
+      let cowry = 0, bank = 0;
+
+      if (freq === 'once') {
+        cowry = principal * Math.pow(1 + cowrywiseRate, n) - principal;
+        bank  = principal * Math.pow(1 + bankRate, n)      - principal;
+      } else {
+        const periods = freq === 'weekly' ? n * 52 : n * 12;
+        const rC = freq === 'weekly' ? cowrywiseRate / 52 : cowrywiseRate / 12;
+        const rB = freq === 'weekly' ? bankRate / 52      : bankRate / 12;
+        const totalInvested = principal * periods;
+        cowry = principal * ((Math.pow(1 + rC, periods) - 1) / rC) - totalInvested;
+        bank  = principal * ((Math.pow(1 + rB, periods) - 1) / rB) - totalInvested;
+      }
+
+      const invested = freq === 'once' ? principal : principal * (freq === 'weekly' ? durationYears * 52 : durationYears * 12);
+      const total = invested + cowry;
+
+      document.getElementById('calcTotal').textContent     = fmt(total);
+      document.getElementById('calcCowrywise').textContent = fmt(cowry);
+      document.getElementById('calcBank').textContent      = fmt(bank);
+
+      const pct = Math.min(95, Math.max(10, (cowry / (cowry + bank)) * 100));
+      document.getElementById('calcBar').style.width = pct + '%';
+    }
+
+    document.getElementById('calcAmount').addEventListener('input', calculate);
+    calculate();
+  </script>
+</body>
+</html>
